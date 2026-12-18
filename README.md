@@ -8,6 +8,7 @@ Data Science student at the University of Illinois Chicago (May 2027) and Live D
 **Certifications:** Google Cybersecurity Certificate
 
 **Projects**
+- [Chicago 311 SQL Case Study](https://github.com/Jamilgasali/chicago-311-sql-case-study): SQL analysis of 884,741 Chicago service requests using CTEs and window functions (`LAG`, `RANK`)
 - [Coffee Machine](https://github.com/Jamilgasali/Coffee-Machine-Project): Java OOP simulation with a menu-driven ordering system
 - [Snake Game](https://github.com/Jamilgasali/Snake-Game-Java): Java Swing game with keyboard controls and collision detection
 
